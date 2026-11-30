@@ -1,6 +1,6 @@
 # Varan Luikham — Equiaux
 
-Self-taught indie game developer from Manipur, India.
+Self-taught indie game developer from NE India.
 
 Been building things in Unity for about six years — mostly for myself. **PRIMALRIFT** is the first one I'm actually shipping.
 
